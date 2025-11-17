@@ -1,0 +1,199 @@
+/* ========== VARIÁVEIS CSS ========== */
+:root {
+    --color-primary: #4E0070;
+    --color-secondary: #4C79D3;
+    --color-white: #ffffff;
+    --color-border: #bebcbc;
+    --color-text: #212529;
+    --color-danger: #dc3545;
+    --gradient-angle: 120deg;
+    --gradient-split: 44.9%;
+    --transition-speed: 0.3s;
+    --border-radius: 10px;
+    --border-radius-large: 20px;
+    --shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* ========== RESET E BASE ========== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+header {
+    border-bottom: 1px solid var(--color-border);
+    padding: 5px;
+    background-color: var(--color-white);
+}
+
+/* ========== FUNDOS ========== */
+#login {
+    background: linear-gradient(120deg, #4C79D3 44.9%, #ffffff 45%) no-repeat fixed;
+    min-height: 100vh;
+}
+
+#app {
+    background: linear-gradient(120deg, #ffffff 44.9%, #4C79D3 45%) no-repeat fixed;
+    min-height: 100vh;
+}
+
+/* Ajuda a centralizar verticalmente o conteúdo do login */
+#login .row.vh-100 {
+    min-height: 100vh;
+}
+
+/* ========== CARTÕES/ÍCONES ========== */
+.icon-detail {
+    font-size: 50px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.info {
+    background-color: var(--color-white);
+    border-radius: 20px 20px 0 0;
+    padding: 20px 0 0 0;
+}
+
+/* ========== PALETA DE CORES ========== */
+.color-primary {
+    color: var(--color-primary);
+}
+
+.color-secondary {
+    color: var(--color-secondary);
+}
+
+.color-danger {
+    color: var(--color-danger);
+}
+
+i:hover {
+    color: var(--color-secondary);
+}
+
+/* ========== NAVBAR ========== */
+.menu {
+    margin-right: 20px;
+}
+
+.menu .btn {
+    transition: all var(--transition-speed) ease;
+    border-radius: var(--border-radius);
+}
+
+.menu .btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.logout {
+    min-width: 5rem !important;
+}
+
+/* textos da coluna esquerda (login) */
+.text-login {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* ========== BOTÕES ========== */
+.button-login,
+.button-default {
+    border-radius: 10px;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.button-login:hover,
+.button-default:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+/* Botão flutuante (+) */
+.button-float {
+    border-radius: 100%;
+    height: 60px;
+    width: 60px;
+    font-size: 35px;
+    position: fixed;
+    padding: 0 !important;
+    bottom: 1rem;
+    right: 2rem;
+    border: 2px solid var(--color-primary);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.button-float:hover {
+    border: 2px solid var(--color-secondary);
+    background-color: var(--color-white);
+    color: var(--color-secondary);
+}
+
+/* ========== LINKS ========== */
+.link-default {
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.link-default:hover {
+    color: var(--color-secondary);
+}
+
+/* ========== IMAGENS DECORATIVAS ========== */
+.images-container {
+    margin-right: 200px;
+}
+
+.coins {
+    position: absolute;
+    bottom: 100px;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 768px) {
+    #login,
+    #app {
+        background: linear-gradient(180deg, var(--color-secondary) 30%, var(--color-white) 30%) no-repeat fixed;
+    }
+
+    .button-float {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        height: 55px;
+        width: 55px;
+        font-size: 30px;
+    }
+
+    .icon-detail {
+        font-size: 40px;
+    }
+
+    .text-login {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .info {
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+    }
+}
